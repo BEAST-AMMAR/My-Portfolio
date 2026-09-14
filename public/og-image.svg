@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Anton&amp;family=JetBrains+Mono:wght@700&amp;family=Space+Grotesk:wght@600;700&amp;display=swap');
+      .font-anton { font-family: 'Anton', Impact, sans-serif; }
+      .font-mono { font-family: 'JetBrains Mono', monospace; }
+      .font-space { font-family: 'Space Grotesk', sans-serif; }
+    </style>
+    <pattern id="dotgrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.5" fill="#17130C" fill-opacity="0.12" />
+    </pattern>
+    <filter id="hardShadow" x="0" y="0" width="120%" height="120%">
+      <feOffset result="offOut" in="SourceAlpha" dx="8" dy="8" />
+      <feColorMatrix result="matrixOut" in="offOut" type="matrix" values="0 0 0 0 0.09 0 0 0 0 0.07 0 0 0 0 0.05 0 0 0 1 0" />
+      <feBlend in="SourceGraphic" in2="matrixOut" mode="normal" />
+    </filter>
+  </defs>
+
+  <!-- Background Paper -->
+  <rect width="1200" height="630" fill="#F4F0E5" />
+  <rect width="1200" height="630" fill="url(#dotgrid)" />
+
+  <!-- Outer Border Frame -->
+  <rect x="24" y="24" width="1152" height="582" rx="28" fill="#FFFDF7" stroke="#17130C" stroke-width="4" filter="url(#hardShadow)" />
+
+  <!-- Accent Top Strip -->
+  <rect x="24" y="24" width="1152" height="14" rx="6" fill="#C9F24B" stroke="#17130C" stroke-width="2" />
+
+  <!-- Eyebrow Pill -->
+  <g transform="translate(68, 68)">
+    <rect width="320" height="38" rx="19" fill="#17130C" />
+    <circle cx="22" cy="19" r="5" fill="#C9F24B" />
+    <text x="38" y="24" class="font-mono" font-size="13" font-weight="700" fill="#C9F24B" letter-spacing="3">AI &amp; ML SYSTEMS ENGINEER</text>
+  </g>
+
+  <!-- Availability Pill -->
+  <g transform="translate(790, 68)">
+    <rect width="340" height="38" rx="19" fill="#C9F24B" stroke="#17130C" stroke-width="2.5" />
+    <circle cx="22" cy="19" r="5" fill="#17130C" />
+    <text x="36" y="24" class="font-mono" font-size="13" font-weight="700" fill="#17130C" letter-spacing="2">OPEN TO INTERNSHIPS · 2026</text>
+  </g>
+
+  <!-- Main Headline -->
+  <text x="68" y="235" class="font-anton" font-size="108" fill="#17130C" letter-spacing="2">MUHAMMAD</text>
+  <text x="68" y="345" class="font-anton" font-size="108" fill="none" stroke="#17130C" stroke-width="3" letter-spacing="2">AMMAR</text>
+
+  <!-- Lime Highlight Block Behind Role -->
+  <g transform="translate(68, 385)">
+    <rect width="520" height="48" rx="10" fill="#C9F24B" stroke="#17130C" stroke-width="2" />
+    <text x="18" y="32" class="font-mono" font-size="18" font-weight="700" fill="#17130C" letter-spacing="2">NLP · LLM · AGENTIC AI · GENAI</text>
+  </g>
+
+  <!-- Subtitle Text -->
+  <text x="68" y="475" class="font-space" font-size="22" font-weight="600" fill="#57503F">
+    9 Shipped End-to-End AI Repos across 9 Domains · Acharya Institute of Tech
+  </text>
+  <text x="68" y="510" class="font-space" font-size="20" font-weight="600" fill="#8A8270">
+    LangChain · FAISS · RAG · YOLOv8 · PyTorch · FastAPI · React · Docker · Qiskit
+  </text>
+
+  <!-- Right Decorative Neubrutalist Cards -->
+  <!-- Card 1: National Award -->
+  <g transform="translate(760, 190)">
+    <rect width="370" height="110" rx="20" fill="#FFFDF7" stroke="#17130C" stroke-width="3" filter="url(#hardShadow)" />
+    <rect x="0" y="0" width="370" height="8" rx="4" fill="#8F7BFF" />
+    <text x="24" y="44" class="font-mono" font-size="12" font-weight="700" fill="#8A8270" letter-spacing="2">NATIONAL HACKATHON</text>
+    <text x="24" y="74" class="font-space" font-size="22" font-weight="700" fill="#17130C">🏅 6th Place — Big Hack 2025</text>
+    <text x="24" y="96" class="font-mono" font-size="12" fill="#57503F">Meduverse · Clinical GenAI RAG</text>
+  </g>
+
+  <!-- Card 2: 9 Repos -->
+  <g transform="translate(760, 335)">
+    <rect width="370" height="110" rx="20" fill="#C9F24B" stroke="#17130C" stroke-width="3" filter="url(#hardShadow)" />
+    <text x="24" y="48" class="font-anton" font-size="38" fill="#17130C">9 SYSTEMS SHIPPED</text>
+    <text x="24" y="80" class="font-space" font-size="16" font-weight="700" fill="#17130C">Healthcare, NIDS, CV, IoT, Edge &amp; Quantum</text>
+  </g>
+
+  <!-- Footer Info -->
+  <g transform="translate(68, 565)">
+    <text x="0" y="0" class="font-mono" font-size="14" font-weight="700" fill="#17130C">github.com/BEAST-AMMAR  |  Bengaluru, India</text>
+  </g>
+</svg>

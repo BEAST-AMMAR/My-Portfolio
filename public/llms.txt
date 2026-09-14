@@ -1,0 +1,72 @@
+# Muhammad Ammar — AI/ML Engineer & Systems Builder
+
+> Personal portfolio, technical capabilities, shipped AI systems catalog, and contact information for Muhammad Ammar.
+
+## Profile Summary
+- **Name**: Muhammad Ammar
+- **Current Role**: AI/ML Engineer, NLP Specialist, Full-Stack AI Developer
+- **Education**: Bachelor of Engineering (B.E.) in Artificial Intelligence & Machine Learning (AI & ML) at Acharya Institute of Technology, Bengaluru, India (Graduation: 2026).
+- **Core Specializations**: Natural Language Processing (NLP), Large Language Models (LLMs), Agentic AI, Retrieval-Augmented Generation (RAG), Computer Vision, Quantum Computing (Qiskit), Full-Stack Engineering (FastAPI, React, Docker).
+- **Availability**: Seeking AI/ML, GenAI, and NLP Engineering internships for 2026 (Bengaluru, onsite, hybrid, or remote).
+- **Email**: muhammad2711.ammar@gmail.com / muhammada.23.beai@acharya.ac.in
+- **GitHub**: https://github.com/BEAST-AMMAR
+- **LinkedIn**: https://www.linkedin.com/in/ammar271103
+
+## Verified Certifications & Honors
+- **6th Place (National)** — Big Hack 2025: Shipped Meduverse, an LLM-powered clinical education platform within 24 hours.
+- **OCI Generative AI Professional** — Oracle Cloud Infrastructure.
+- **OCI AI Foundations Associate** — Oracle Cloud Infrastructure.
+- **Participant** — Smart India Hackathon (SIH) 2025.
+
+## Shipped AI Systems Portfolio (9 End-to-End Repos)
+1. **MEDUVERSE** (Healthcare GenAI / National Hackathon Finalist):
+   - Description: LLM-powered medical education platform with RAG drug-interaction retrieval using FAISS embeddings, multi-turn AI patient simulator for symptom-to-diagnosis reasoning, and interactive 3D anatomical viewer.
+   - Stack: LangChain, RAG, FAISS, FastAPI, React, LLM Fine-Tuning, Docker.
+   - Repository: https://github.com/BEAST-AMMAR/Meduverse
+
+2. **HYBRID NIDS** (Cybersecurity & Real-Time Threat Intelligence):
+   - Description: Network Intrusion Detection System combining Deep Autoencoders and Isolation Forests on live network traffic captured via Scapy. Benchmark-tested against NSL-KDD, integrated with RAG-based SOC analyst explainability.
+   - Stack: Python, FastAPI, React, TensorFlow, Scapy, RAG, Docker.
+   - Repository: https://github.com/BEAST-AMMAR/hybrid-nids
+
+3. **LAUNDRYMANN** (Smart IoT & Multi-Model Computer Vision):
+   - Description: AI laundry and fabric care assistant featuring live YOLOv8 clothing item segmentation, custom-trained CNN for fabric/color classification, Tesseract OCR for laundry care labels, and chemical stain treatment engine.
+   - Stack: YOLOv8, PyTorch, Tesseract OCR, Streamlit, FastAPI, OpenCV.
+   - Repository: https://github.com/BEAST-AMMAR/LaundryMann
+
+4. **FRIDGEASSIST** (Edge Vision & Food Spoilage Prevention):
+   - Description: Lightweight 2.9M-parameter CNN for multi-factor food spoilage detection (fungal growth, HSV color degradation, texture entropy) optimized for Raspberry Pi and edge IoT devices.
+   - Stack: PyTorch, Custom CNN, OpenCV, Docker, Raspberry Pi.
+   - Repository: https://github.com/BEAST-AMMAR
+
+5. **AUTOMATED RESUME SCREENER** (NLP & Talent Intelligence):
+   - Description: End-to-end recruitment pipeline extracting skills and semantic fit from candidate resumes via spaCy NER and cosine embeddings, with recruiter dashboard.
+   - Stack: NLP, spaCy, FastAPI, React, Scikit-learn.
+   - Repository: https://github.com/BEAST-AMMAR
+
+6. **VOICE-ASSISTANT FOR ACCESSIBILITY** (Edge Audio & ASR):
+   - Description: Offline voice control interface running Vosk Speech Recognition and offline TTS for accessibility-impaired users.
+   - Stack: Vosk ASR, Python, pyttsx3, SoundDevice.
+   - Repository: https://github.com/BEAST-AMMAR
+
+7. **QUANTUM SIMULATION OF HAMILTONIANS** (Quantum Computing Research):
+   - Description: Quantum circuit simulation exploring time-evolution operators and Trotterization for molecular energy minimization via Qiskit.
+   - Stack: Qiskit, Python, NumPy, Matplotlib.
+   - Repository: https://github.com/BEAST-AMMAR
+
+8. **ANOMALY DETECTION IN IOT SENSOR STREAMS** (Time-Series ML):
+   - Description: Streaming multivariate sensor anomaly detection utilizing LSTM Autoencoders with dynamic thresholding and alert dispatching.
+   - Stack: PyTorch, Pandas, Scikit-learn, FastAPI.
+   - Repository: https://github.com/BEAST-AMMAR
+
+9. **FREELANCE FULL-STACK PLATFORM** (Web & Cloud Architecture):
+   - Description: High-conversion client web application featuring JWT authentication, Supabase PostgreSQL, and automated deployment pipelines.
+   - Stack: React, Supabase, Tailwind, Node.js, Vercel.
+   - Repository: https://github.com/BEAST-AMMAR
+
+## Technical Skills Index
+- **Programming Languages**: Python, C++, C, JavaScript, TypeScript, SQL.
+- **Machine Learning & AI**: Natural Language Processing (NLP), Large Language Models (LLMs), Agentic AI, RAG, LangChain, PyTorch, TensorFlow, Scikit-learn, YOLOv8, OpenCV, Hugging Face Transformers.
+- **Backend & Cloud**: FastAPI, RESTful APIs, Docker, PostgreSQL, Supabase, SQLite, MLOps, Oracle Cloud Infrastructure (OCI).
+- **Frontend & Creative Tech**: React, Three.js, Framer Motion, Lenis, Vite, HTML5, Vanilla CSS, Tailwind CSS.
+- **Emerging Tech**: Qiskit (Quantum Computing), Edge AI (Raspberry Pi, TensorRT).
