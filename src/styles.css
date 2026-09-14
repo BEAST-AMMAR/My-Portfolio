@@ -447,7 +447,19 @@ section { position: relative; }
 
 /* ═══════════ ABOUT ═══════════ */
 .about { padding: 8rem 0; background: var(--paper2); border-bottom: 2px solid var(--ink); overflow: hidden; }
-.about__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4.5rem; align-items: center; margin-top: 2.5rem; }
+.about__grid {
+  display: grid;
+  grid-template-columns: 1.12fr 0.88fr;
+  grid-template-areas:
+    "bio photo"
+    "extra photo";
+  gap: 2.2rem 4.5rem;
+  align-items: start;
+  margin-top: 2.5rem;
+}
+.about__bio { grid-area: bio; }
+.about__photo { grid-area: photo; position: sticky; top: 6.5rem; }
+.about__extra { grid-area: extra; }
 .about__body p { font-size: 1rem; line-height: 1.85; color: var(--ink2); margin-bottom: 1.2rem; font-weight: 500; }
 .about__body p strong { color: var(--ink); }
 .about__stats { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 2.2rem; }
@@ -669,7 +681,16 @@ section { position: relative; }
   .hero__grid { grid-template-columns: 1fr; gap: 2.5rem; }
   .hero__right { height: min(52vh, 440px); min-height: 340px; order: -1; }
   
-  .about__grid, .skills__layout, .contact__grid { grid-template-columns: 1fr; gap: 3rem; }
+  .about__grid {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "bio"
+      "photo"
+      "extra";
+    gap: 2.5rem;
+  }
+  .about__photo { position: static; margin: 0.5rem auto 1rem; width: 100%; }
+  .skills__layout, .contact__grid { grid-template-columns: 1fr; gap: 3rem; }
   .skills__sticky { position: static; }
   .photo__card img { height: 380px; }
   
