@@ -82,15 +82,6 @@ export default function About() {
                   <div className="s">Acharya Institute of Technology · AIML</div>
                 </div>
               </motion.div>
-              <motion.div
-                className="photo__badge"
-                initial={{ scale: 0, rotate: 30 }}
-                whileInView={{ scale: 1, rotate: 6 }}
-                viewport={{ once: true }}
-                transition={{ type: 'spring', stiffness: 200, damping: 13, delay: 0.4 }}
-              >
-                EST. 2004 ✦ BENGALURU
-              </motion.div>
             </div>
           </motion.div>
 

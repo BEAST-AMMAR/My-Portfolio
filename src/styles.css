@@ -499,13 +499,6 @@ section { position: relative; }
   width: 110px; height: 30px; background: rgba(201,242,75,.85);
   border: 2px solid var(--ink); border-radius: 4px; z-index: 3;
 }
-.photo__badge {
-  position: absolute; bottom: -16px; right: -14px; z-index: 4;
-  font-family: var(--font-m); font-weight: 700; font-size: .6rem; letter-spacing: .14em;
-  background: var(--violet); color: var(--white); border: 2px solid var(--ink);
-  border-radius: 999px; padding: .5rem .9rem; box-shadow: 3px 3px 0 var(--ink);
-  transform: rotate(6deg);
-}
 
 /* ═══════════ SKILLS ═══════════ */
 .skills { padding: 8rem 0; overflow: hidden; }
@@ -743,7 +736,6 @@ section { position: relative; }
   
   .photo { max-width: 320px; }
   .photo__card img { height: 320px; }
-  .photo__badge { right: -6px; bottom: -12px; font-size: .52rem; padding: .4rem .7rem; }
   .photo__tape { width: 85px; height: 24px; top: -10px; }
   
   .about__stats { grid-template-columns: 1fr; }
