@@ -25,4 +25,4 @@ User-agent: Amazonbot
 Allow: /
 
 # Sitemap location
-Sitemap: https://ammar-portfolio.vercel.app/sitemap.xml
+Sitemap: https://my-portfolio-ammar27.vercel.app/sitemap.xml

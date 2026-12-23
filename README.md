@@ -14,7 +14,7 @@
 *Final-Year B.E. AI & ML Engineering Student at Acharya Institute of Technology, Bengaluru.*  
 *Seeking AI/ML, GenAI & NLP Internships — 2026.*
 
-[🌐 Live Portfolio Demo](https://ammar-portfolio.vercel.app/) • [📫 Contact Ammar](mailto:muhammad2711.ammar@gmail.com) • [💼 LinkedIn](https://www.linkedin.com/in/ammar271103) • [🐙 GitHub](https://github.com/BEAST-AMMAR)
+[🌐 Live Portfolio Demo](https://my-portfolio-ammar27.vercel.app/) • [📫 Contact Ammar](mailto:muhammad2711.ammar@gmail.com) • [💼 LinkedIn](https://www.linkedin.com/in/ammar271103) • [🐙 GitHub](https://github.com/BEAST-AMMAR)
 
 ---
 
