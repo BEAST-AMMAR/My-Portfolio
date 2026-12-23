@@ -1,0 +1,117 @@
+# MUHAMMAD AMMAR — Full Portfolio & Engineering Knowledge Base
+
+> Canonical URL: https://my-portfolio-ammar27.vercel.app/
+> Concise Summary: https://my-portfolio-ammar27.vercel.app/llms.txt
+> Last Updated: 2026-12-24
+> Auto-generated from `src/data.js` via `scripts/sync-llms.mjs`.
+
+## Identity & Availability
+- **Name**: MUHAMMAD AMMAR
+- **Role**: AI / ML Engineer (NLP · LLM · Agentic AI · GenAI)
+- **Location**: Bengaluru, IN
+- **Email**: muhammad2711.ammar@gmail.com
+- **Academic Email**: muhammada.23.beai@acharya.ac.in
+- **GitHub**: https://github.com/BEAST-AMMAR
+- **LinkedIn**: https://www.linkedin.com/in/ammar271103
+- **Bio**: I'm Muhammad Ammar, a final-year B.E. AI & ML Engineering student at Acharya Institute of Technology, Bengaluru. I don't collect tutorials — I ship systems. 11 live & open-source builds spanning GenAI, legal tech, pharma compliance, cybersecurity, robotics, edge CV, and quantum ML.
+- **Focus**: My core focus is Natural Language Processing, Large Language Models, and Agentic AI — backed by production-grade engineering in LangGraph, FastAPI, React, TypeScript, and Docker. I believe the next era belongs to people who pair verifiable AI with interfaces that feel alive.
+- **Seeking**: Currently building evidence-grounded multi-agent systems, regulated QMS workflows, and quantum-classical validation harnesses. Seeking AI/ML, GenAI or NLP internships — remote or Bengaluru-based, 2026.
+
+## Verified Certifications & Honors
+- OCI AI Foundations Associate — Oracle
+- OCI Generative AI Professional — Oracle
+- 6th Place — Big Hack 2025 (National)
+- Smart India Hackathon 2025 — Participant
+
+## Complete Project Case Studies (11 Builds)
+### 1. UKASHA CONSTRUCTIONS (Quantum & Web, undefined)
+- **Badge**: Freelance · Full-Stack Web
+- **Highlight**: 🤝 Client Work — Live
+- **Summary**: A live client website designed, built, and shipped entirely as a freelance full-stack web developer — from first wireframe to production deploy on Vercel. Fully responsive, performance-tuned, and maintained end-to-end for a real business.
+- **Key Metric**: Live in production
+- **Tech Stack**: Client Work, Full-Stack, Vercel, Responsive UI
+- **Primary Link**: https://ukasha-constructions.vercel.app
+
+### 2. MEDUVERSE (GenAI, undefined)
+- **Badge**: Healthcare GenAI · Hackathon
+- **Highlight**: 🏅 6th — Big Hack 2025 (National)
+- **Summary**: Gamified medical education platform featuring AI tutoring, 3D anatomy exploration, virtual patient case simulators, and a drug-interaction lab. Powered by an async FastAPI circuit-breaker LLMRouter (Gemini, OpenRouter, Ollama), Firebase/Firestore, React + MUI + Framer Motion, and multi-stage Docker builds.
+- **Key Metric**: 6th / National · Dockerized
+- **Tech Stack**: FastAPI, LLMRouter, React, Framer Motion, Firebase, Docker
+- **Primary Link**: https://github.com/BEAST-AMMAR/meduverse
+
+### 3. DEVIATION IQ (Agents, undefined)
+- **Badge**: Pharma Compliance · Agentic AI
+- **Highlight**: FDA 21 CFR Part 11 · GAMP 5
+- **Summary**: Pharmaceutical-grade AI Deviation Intake Module compliant with FDA 21 CFR Part 11, ICH Q9/Q10, and India DPDP Act 2023. Uses a LangGraph multi-agent state machine (Router, Extractor, Risk Assessor, Patch) with zero-hallucination guardrails, immutable audit trails, and PDF/DOCX dossier exports.
+- **Key Metric**: 43+ Tests Passing
+- **Tech Stack**: LangGraph, FastAPI, React 19, Redux Toolkit, ICH Q9, Audit Trail
+- **Primary Link**: https://github.com/BEAST-AMMAR/Deviation-QMS-IQ
+
+### 4. VIDHICHAKSHU 3.0 (GenAI, undefined)
+- **Badge**: Legal & Heritage AI · v3.0
+- **Highlight**: Live Deployment
+- **Summary**: Enterprise AI vision platform for Indian legal & heritage documents — deciphers century-old handwritten property deeds (Bainama, Khasra, Sanad), ancient scripts (Modi, Halegannada, Nastaliq), and verbatim court audio for citizens, farmers, and legal practitioners.
+- **Key Metric**: Multi-script OCR · Legal AI
+- **Tech Stack**: TypeScript, React, FastAPI, Node.js, Tailwind, Docker
+- **Primary Link**: https://github.com/BEAST-AMMAR/vidhichakshu
+- **Live Demo**: https://dharma-lens.vercel.app
+
+### 5. FAKE NEWS ENGINE (NLP & Security, undefined)
+- **Badge**: NLP · Disinformation Defense
+- **Highlight**: Tribrid Intelligence v2.1
+- **Summary**: High-throughput probabilistic NLP & live fact-consensus architecture engineered to detect fabricated articles, clickbait, and coordinated disinformation campaigns. Decouples stylistic ML analysis from source provenance and ground-truth verification in a defense-in-depth pipeline.
+- **Key Metric**: 95.40% Acc · 0.9896 ROC-AUC
+- **Tech Stack**: Python, FastAPI, Scikit-learn, Probabilistic NLP, Docker
+- **Primary Link**: https://github.com/BEAST-AMMAR/Fake-news-detection-Engine
+
+### 6. CRUX (LLM COUNCIL) (Agents, undefined)
+- **Badge**: Decision AI · Contract Audit
+- **Highlight**: 0.00% Hallucinated Citations
+- **Summary**: Evidence-grounded second-opinion engine for high-stakes consumer contracts (leases, offer letters, loans, insurance). Replaces persona debate with low-correlation committees, deterministic verbatim quote gates, interventional placebo controls, and Value-of-Information checks.
+- **Key Metric**: Interventional Consensus
+- **Tech Stack**: Python, Multi-Agent, Consensus AI, Quote Gates, VOI
+- **Primary Link**: https://github.com/BEAST-AMMAR/MY-LLM-council
+
+### 7. HYBRID NIDS v1.0 (NLP & Security, undefined)
+- **Badge**: Cybersecurity · Explainable AI
+- **Summary**: Real-time Network Intrusion Detection System fusing a Deep Autoencoder (α=0.75) with an Isolation Forest ensemble (1−α=0.25), paired with SHAP Explainable AI and RAG-generated threat explanations for SOC analysts. Validated on the full 22,544-packet KDDTest+ benchmark.
+- **Key Metric**: 22,544-packet KDDTest+
+- **Tech Stack**: TensorFlow 2.16, Isolation Forest, SHAP XAI, RAG, FastAPI, React 19
+- **Primary Link**: https://github.com/BEAST-AMMAR/HYBRID-NIDS-v1.0
+
+### 8. ZAPZIP (Quantum & Web, undefined)
+- **Badge**: Quantum ML · Research Instrument
+- **Highlight**: Tier A Pre-Registered Evidence
+- **Summary**: Validated measurement instrument for quantum dynamics complexity & explainer. Pairs ground-truth spin-chain universes (verified via level-spacing ratio and entanglement growth) with Kaspar-Schuster LZ76 compression probes and headline PCI-Q metrics that survive falsification.
+- **Key Metric**: 100% Tests Passing
+- **Tech Stack**: Python, Quantum ML, LZ76, Spectral Audit, CI Verified
+- **Primary Link**: https://github.com/BEAST-AMMAR/MyQuantumm_space
+
+### 9. NEXUS LAUNDRY AI (CV & IoT, undefined)
+- **Badge**: Industrial Robotics · CV Workcell
+- **Highlight**: 100% Safety Guardrails
+- **Summary**: LaundryMann 2.0 — autonomous industrial garment sorting & quality inspection workcell built for hospitals and commercial processing plants. Combines YOLOv8 & OpenCV perception, 6-DOF manipulator ROS actions, zero-tolerance safety guardrails, FastAPI backend, and Streamlit telemetry.
+- **Key Metric**: 30/30 Tests Passing
+- **Tech Stack**: YOLOv8, OpenCV, ROS Action, 6-DOF, FastAPI, Streamlit
+- **Primary Link**: https://github.com/BEAST-AMMAR/LaundryMann
+
+### 10. FRIDGEASSIST 2.0 (CV & IoT, undefined)
+- **Badge**: Edge Vision · Smart Home IoT
+- **Highlight**: IDOR-Safe · XSS-Immune
+- **Summary**: AI-powered smart refrigerator intelligence transforming any fridge into a food-waste reduction platform using a smartphone or $5 ESP32-CAM. Engineered with FastAPI, PyTorch 2.1, OpenCV 5.0, hardened security controls, and comprehensive automated test coverage.
+- **Key Metric**: 56/56 Tests Passing
+- **Tech Stack**: PyTorch 2.1, OpenCV 5.0, ESP32-CAM, FastAPI, IoT
+- **Primary Link**: https://github.com/BEAST-AMMAR/FridgeASSIST
+
+### 11. MICROPLASTIC DETECTION (CV & IoT, undefined)
+- **Badge**: Environmental AI · Ensemble CV
+- **Summary**: Full-stack microplastics detection platform combining a YOLOv8 + MobileNetV2 + XGBoost ensemble for real-time water sample analysis. Includes 5 preprocessing methods (incl. CLAHE), 15+ REST API endpoints, ThingSpeak IoT cloud sync, live analytics dashboard, and Docker Compose deployment.
+- **Key Metric**: 15+ API Endpoints · Docker
+- **Tech Stack**: YOLOv8, MobileNetV2, XGBoost, CLAHE, ThingSpeak, Docker
+- **Primary Link**: https://github.com/BEAST-AMMAR/Microplastic-detection-using-AIML-Mini-Project-
+
+## Technical Skills Index
+- **AI · Agents · NLP · ML**: Python, NLP, LLM, Agentic AI, LangGraph, RAG, YOLOv8, MobileNetV2, XGBoost, Scikit-learn, SHAP XAI, OpenCV, Isolation Forest, Autoencoders, NLTK, spaCy.
+- **Full-Stack & Systems**: React, FastAPI, TypeScript, Docker, Node.js, Redux Toolkit, Streamlit, Tailwind CSS, Firebase, Supabase, PostgreSQL, REST APIs, Git / GitHub, Vercel.
+- **Quantum · Robotics · Edge**: PyTorch, TensorFlow, Qiskit, PCI-Q / LZ76, ROS Actions, 6-DOF Kinematics, ESP32-CAM, Raspberry Pi, ThingSpeak IoT, Tesseract OCR, 21 CFR Part 11.

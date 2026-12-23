@@ -1,46 +1,67 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  
+
   <!-- Primary SEO Meta Tags -->
   <title>Muhammad Ammar — AI/ML Engineer | NLP · LLM · Agentic AI</title>
   <meta name="title" content="Muhammad Ammar — AI/ML Engineer | NLP · LLM · Agentic AI" />
-  <meta name="description" content="Portfolio of Muhammad Ammar — AI/ML Engineer &amp; B.E. AI/ML student at Acharya Institute of Technology, Bengaluru. 11 shipped AI &amp; web systems (GenAI, LangGraph, RAG, NLP, Legal AI, Pharma QMS, Cybersecurity, CV, Robotics, Quantum ML). Seeking AI/ML internships 2026." />
-  <meta name="keywords" content="Muhammad Ammar, AI Engineer, ML Engineer, Machine Learning, NLP, Large Language Models, LLM, Agentic AI, RAG, LangChain, PyTorch, FastAPI, React, Docker, Bengaluru AI Engineer, Acharya Institute of Technology, Big Hack 2025" />
+  <meta name="description"
+    content="Portfolio of Muhammad Ammar — AI/ML Engineer &amp; B.E. AI/ML student at Acharya Institute of Technology, Bengaluru. 11 shipped AI &amp; web systems (GenAI, LangGraph, RAG, NLP, Legal AI, Pharma QMS, Cybersecurity, CV, Robotics, Quantum ML). Seeking AI/ML internships 2026." />
+  <meta name="keywords"
+    content="Muhammad Ammar, AI Engineer, ML Engineer, Machine Learning, NLP, Large Language Models, LLM, Agentic AI, LangGraph, RAG, LangChain, PyTorch, TensorFlow, FastAPI, React, TypeScript, Docker, Bengaluru AI Engineer, Acharya Institute of Technology, Big Hack 2025, MeduVerse, VidhiChakshu, DeviationIQ, Hybrid NIDS" />
   <meta name="author" content="Muhammad Ammar" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
   <meta name="theme-color" content="#F4F0E5" />
   <meta name="color-scheme" content="light" />
+  <meta name="geo.region" content="IN-KA" />
+  <meta name="geo.placename" content="Bengaluru" />
   <link rel="canonical" href="https://my-portfolio-ammar27.vercel.app/" />
+
+  <!-- GEO / LLM Discovery & Web App Manifest -->
+  <link rel="alternate" type="text/plain" href="https://my-portfolio-ammar27.vercel.app/llms.txt" title="LLMs Knowledge Summary" />
+  <link rel="alternate" type="text/plain" href="https://my-portfolio-ammar27.vercel.app/llms-full.txt" title="LLMs Full Portfolio Catalog" />
+  <link rel="manifest" href="/manifest.webmanifest" />
 
   <!-- Favicon & Icons -->
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="apple-touch-icon" href="/favicon.svg" />
 
   <!-- Open Graph / Facebook / LinkedIn -->
-  <meta property="og:type" content="website" />
+  <meta property="og:type" content="profile" />
+  <meta property="profile:first_name" content="Muhammad" />
+  <meta property="profile:last_name" content="Ammar" />
   <meta property="og:url" content="https://my-portfolio-ammar27.vercel.app/" />
   <meta property="og:site_name" content="Muhammad Ammar — AI/ML Portfolio" />
-  <meta property="og:title" content="Muhammad Ammar — AI/ML Engineer | 11 Shipped AI Systems" />
-  <meta property="og:description" content="Final-year B.E. AI &amp; ML engineer at Acharya Institute of Technology, Bengaluru. 11 shipped builds including MeduVerse, VidhiChakshu 3.0, DeviationIQ, Crux, Fake News Engine, Hybrid NIDS v1.0, and ZapZip." />
+  <meta property="og:title" content="Muhammad Ammar — AI/ML Engineer | 11 Shipped AI &amp; Web Systems" />
+  <meta property="og:description"
+    content="Final-year B.E. AI &amp; ML engineer at Acharya Institute of Technology, Bengaluru. 11 shipped builds including Ukasha Constructions, MeduVerse, DeviationIQ, VidhiChakshu 3.0, Fake News Engine, Crux, Hybrid NIDS v1.0, and ZapZip." />
   <meta property="og:image" content="https://my-portfolio-ammar27.vercel.app/og-image.png" />
+  <meta property="og:image:type" content="image/png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Muhammad Ammar — AI and ML Systems Engineer portfolio preview card" />
   <meta property="og:locale" content="en_US" />
 
   <!-- Twitter / X -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:url" content="https://my-portfolio-ammar27.vercel.app/" />
-  <meta name="twitter:title" content="Muhammad Ammar — AI/ML Engineer | 11 Shipped AI Systems" />
-  <meta name="twitter:description" content="11 shipped AI &amp; web builds spanning GenAI, Agentic AI, Legal Tech, Pharma Compliance, Cybersecurity, Robotics, Edge CV, and Quantum ML. Open to 2026 internships." />
+  <meta name="twitter:title" content="Muhammad Ammar — AI/ML Engineer | 11 Shipped AI &amp; Web Systems" />
+  <meta name="twitter:description"
+    content="11 shipped AI &amp; web builds spanning GenAI, Agentic AI, Legal Tech, Pharma Compliance, Cybersecurity, Robotics, Edge CV, and Quantum ML. Open to 2026 internships." />
   <meta name="twitter:image" content="https://my-portfolio-ammar27.vercel.app/og-image.png" />
+  <meta name="twitter:image:alt" content="Muhammad Ammar — AI and ML Systems Engineer portfolio preview card" />
 
   <!-- Fonts Preconnect & Display Swap -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap"
+    rel="stylesheet" />
 
   <!-- AEO & GEO Structured Data (JSON-LD) -->
   <script type="application/ld+json">
@@ -54,7 +75,7 @@
         "givenName": "Muhammad",
         "familyName": "Ammar",
         "jobTitle": "AI/ML Engineer",
-        "disambiguatingDescription": "Final-year B.E. AI & ML Engineering student at Acharya Institute of Technology building production-ready AI systems in NLP, LLMs, and Agentic AI.",
+        "disambiguatingDescription": "Final-year B.E. AI & ML Engineering student at Acharya Institute of Technology, Bengaluru, building production-ready AI systems in NLP, LLMs, and Agentic AI.",
         "url": "https://my-portfolio-ammar27.vercel.app/",
         "image": "https://my-portfolio-ammar27.vercel.app/og-image.png",
         "email": "mailto:muhammad2711.ammar@gmail.com",
@@ -70,6 +91,7 @@
           "address": {
             "@type": "PostalAddress",
             "addressLocality": "Bengaluru",
+            "addressRegion": "Karnataka",
             "addressCountry": "IN"
           }
         },
@@ -77,26 +99,51 @@
           "https://github.com/BEAST-AMMAR",
           "https://www.linkedin.com/in/ammar271103"
         ],
+        "hasCredential": [
+          {
+            "@type": "EducationalOccupationalCredential",
+            "name": "Oracle Cloud Infrastructure Generative AI Professional",
+            "credentialCategory": "certification",
+            "recognizedBy": {
+              "@type": "Organization",
+              "name": "Oracle"
+            }
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            "name": "Oracle Cloud Infrastructure AI Foundations Associate",
+            "credentialCategory": "certification",
+            "recognizedBy": {
+              "@type": "Organization",
+              "name": "Oracle"
+            }
+          }
+        ],
         "knowsAbout": [
           "Artificial Intelligence",
           "Machine Learning",
           "Natural Language Processing",
           "Large Language Models",
           "Agentic AI",
+          "LangGraph",
           "Retrieval-Augmented Generation (RAG)",
           "Computer Vision",
           "YOLOv8",
           "PyTorch",
+          "TensorFlow",
           "FastAPI",
           "React",
+          "TypeScript",
           "Docker",
+          "SHAP Explainable AI",
           "Qiskit Quantum Computing",
           "MLOps"
         ],
         "award": [
           "6th Place - Big Hack 2025 (National Hackathon)",
           "Oracle Cloud Infrastructure Generative AI Professional",
-          "Oracle Cloud Infrastructure AI Foundations Associate"
+          "Oracle Cloud Infrastructure AI Foundations Associate",
+          "Smart India Hackathon 2025 Participant"
         ]
       },
       {
@@ -104,6 +151,7 @@
         "@id": "https://my-portfolio-ammar27.vercel.app/#website",
         "url": "https://my-portfolio-ammar27.vercel.app/",
         "name": "Muhammad Ammar Portfolio",
+        "inLanguage": "en",
         "description": "Showcase of 11 shipped AI & web systems built by AI/ML Engineer Muhammad Ammar.",
         "publisher": {
           "@id": "https://my-portfolio-ammar27.vercel.app/#person"
@@ -114,6 +162,8 @@
         "@id": "https://my-portfolio-ammar27.vercel.app/#webpage",
         "url": "https://my-portfolio-ammar27.vercel.app/",
         "name": "Muhammad Ammar — AI/ML Engineer Portfolio",
+        "inLanguage": "en",
+        "dateModified": "2026-12-24",
         "about": {
           "@id": "https://my-portfolio-ammar27.vercel.app/#person"
         },
@@ -123,39 +173,40 @@
       },
       {
         "@type": "ItemList",
-        "name": "Key Shipped AI Systems by Muhammad Ammar",
+        "name": "11 Shipped AI & Web Systems by Muhammad Ammar",
+        "numberOfItems": 11,
         "itemListElement": [
           {
-            "@type": "SoftwareApplication",
+            "@type": "WebApplication",
             "position": 1,
+            "name": "Ukasha Constructions",
+            "description": "Live freelance client website designed, built, and deployed end-to-end on Vercel.",
+            "applicationCategory": "BusinessApplication",
+            "url": "https://ukasha-constructions.vercel.app"
+          },
+          {
+            "@type": "SoftwareApplication",
+            "position": 2,
             "name": "MeduVerse",
-            "description": "Gamified medical education platform with async FastAPI LLMRouter, 3D anatomy exploration, virtual patient simulators, and drug interaction lab.",
+            "description": "Gamified medical education platform with async FastAPI LLMRouter, 3D anatomy exploration, virtual patient simulators, and drug interaction lab. 6th Place at Big Hack 2025 (National).",
             "applicationCategory": "EducationalApplication",
             "url": "https://github.com/BEAST-AMMAR/meduverse"
           },
           {
             "@type": "SoftwareApplication",
-            "position": 2,
-            "name": "VidhiChakshu 3.0",
-            "description": "Enterprise AI vision platform for deciphering Indian legal and heritage documents, ancient scripts, and verbatim court audio.",
-            "applicationCategory": "BusinessApplication",
-            "url": "https://github.com/BEAST-AMMAR/vidhichakshu"
-          },
-          {
-            "@type": "SoftwareApplication",
             "position": 3,
             "name": "DeviationIQ",
-            "description": "FDA 21 CFR Part 11 & ICH Q9/Q10 compliant AI deviation intake module powered by a LangGraph multi-agent state machine.",
+            "description": "FDA 21 CFR Part 11 & ICH Q9/Q10 compliant AI deviation intake module powered by a LangGraph multi-agent state machine with immutable audit trails and 43+ passing tests.",
             "applicationCategory": "BusinessApplication",
             "url": "https://github.com/BEAST-AMMAR/Deviation-QMS-IQ"
           },
           {
             "@type": "SoftwareApplication",
             "position": 4,
-            "name": "Crux (LLM Council)",
-            "description": "Evidence-grounded second-opinion engine for consumer contracts with low-correlation committees and deterministic verbatim quote gates.",
-            "applicationCategory": "UtilitiesApplication",
-            "url": "https://github.com/BEAST-AMMAR/MY-LLM-council"
+            "name": "VidhiChakshu 3.0",
+            "description": "Enterprise AI vision platform for deciphering Indian legal and heritage documents, ancient scripts, and verbatim court audio.",
+            "applicationCategory": "BusinessApplication",
+            "url": "https://github.com/BEAST-AMMAR/vidhichakshu"
           },
           {
             "@type": "SoftwareApplication",
@@ -168,18 +219,50 @@
           {
             "@type": "SoftwareApplication",
             "position": 6,
+            "name": "Crux (LLM Council)",
+            "description": "Evidence-grounded second-opinion engine for consumer contracts with low-correlation committees and deterministic verbatim quote gates (0.00% hallucinated citations).",
+            "applicationCategory": "UtilitiesApplication",
+            "url": "https://github.com/BEAST-AMMAR/MY-LLM-council"
+          },
+          {
+            "@type": "SoftwareApplication",
+            "position": 7,
             "name": "Hybrid NIDS v1.0",
-            "description": "Real-time explainable NIDS fusing Deep Autoencoder and Isolation Forest with SHAP XAI and RAG threat summaries.",
+            "description": "Real-time explainable NIDS fusing Deep Autoencoder and Isolation Forest with SHAP XAI and RAG threat summaries, benchmarked on 22,544-packet KDDTest+.",
             "applicationCategory": "SecurityApplication",
             "url": "https://github.com/BEAST-AMMAR/HYBRID-NIDS-v1.0"
           },
           {
             "@type": "SoftwareApplication",
-            "position": 7,
+            "position": 8,
             "name": "ZapZip",
-            "description": "Validated measurement instrument for quantum dynamics complexity and PCI-Q / LZ76 probes with spectral audits.",
+            "description": "Validated measurement instrument for quantum dynamics complexity and PCI-Q / LZ76 probes with spectral audits and Tier A pre-registered evidence.",
             "applicationCategory": "ScientificApplication",
             "url": "https://github.com/BEAST-AMMAR/MyQuantumm_space"
+          },
+          {
+            "@type": "SoftwareApplication",
+            "position": 9,
+            "name": "Nexus Laundry AI (LaundryMann 2.0)",
+            "description": "Autonomous industrial garment sorting and quality inspection workcell combining YOLOv8, OpenCV, ROS actions, 6-DOF kinematics, and 100% safety guardrails.",
+            "applicationCategory": "UtilitiesApplication",
+            "url": "https://github.com/BEAST-AMMAR/LaundryMann"
+          },
+          {
+            "@type": "SoftwareApplication",
+            "position": 10,
+            "name": "FridgeASSIST 2.0",
+            "description": "Smart refrigerator edge vision AI using PyTorch 2.1, OpenCV 5.0, and ESP32-CAM with 56/56 automated tests passing.",
+            "applicationCategory": "UtilitiesApplication",
+            "url": "https://github.com/BEAST-AMMAR/FridgeASSIST"
+          },
+          {
+            "@type": "SoftwareApplication",
+            "position": 11,
+            "name": "Microplastic Detection",
+            "description": "Full-stack YOLOv8 + MobileNetV2 + XGBoost ensemble for water microplastic detection with CLAHE preprocessing, 15+ REST endpoints, and ThingSpeak IoT.",
+            "applicationCategory": "ScientificApplication",
+            "url": "https://github.com/BEAST-AMMAR/Microplastic-detection-using-AIML-Mini-Project-"
           }
         ]
       },
@@ -191,23 +274,31 @@
             "name": "Who is Muhammad Ammar?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Muhammad Ammar is an AI/ML Engineer and final-year B.E. AI & ML Engineering student at Acharya Institute of Technology, Bengaluru. He specializes in Natural Language Processing (NLP), Large Language Models (LLMs), and Agentic AI with 9 end-to-end systems shipped across 9 domains."
+              "text": "Muhammad Ammar is an AI/ML Engineer and final-year B.E. AI & ML Engineering student at Acharya Institute of Technology, Bengaluru. He specializes in Natural Language Processing (NLP), Large Language Models (LLMs), and Agentic AI with 11 shipped AI and web builds."
             }
           },
           {
             "@type": "Question",
-            "name": "What major AI projects has Muhammad Ammar built?",
+            "name": "What major AI and web projects has Muhammad Ammar built?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Muhammad Ammar has built and open-sourced Meduverse (6th place national Big Hack 2025 winner, healthcare GenAI RAG system), Hybrid NIDS (deep learning network intrusion detector for live packets), and LaundryMann (multi-model computer vision with YOLOv8 and custom CNNs), among 9 total shipped systems."
+              "text": "His 11 shipped builds include Ukasha Constructions (live freelance client site), MeduVerse (6th place national Big Hack 2025 clinical GenAI platform), DeviationIQ (FDA 21 CFR Part 11 LangGraph agent system), VidhiChakshu 3.0 (Indian legal and heritage document AI), Fake News Detection Engine (95.40% accuracy, 0.9896 ROC-AUC), Crux (contract audit consensus engine), Hybrid NIDS v1.0, ZapZip (quantum complexity instrument), Nexus Laundry AI, FridgeASSIST 2.0, and Microplastic Detection."
             }
           },
           {
             "@type": "Question",
-            "name": "Is Muhammad Ammar available for internships in 2026?",
+            "name": "Is Muhammad Ammar available for AI/ML internships in 2026?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes, Muhammad Ammar is actively seeking AI/ML, GenAI, and NLP Engineering internships for 2026 (open to remote, hybrid, or onsite in Bengaluru, India)."
+              "text": "Yes. Muhammad Ammar is actively seeking AI/ML, GenAI, and NLP Engineering internships for 2026, open to remote, hybrid, or onsite roles in Bengaluru, India."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What certifications does Muhammad Ammar hold?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Muhammad Ammar holds two Oracle Cloud Infrastructure certifications: OCI Generative AI Professional and OCI AI Foundations Associate. He also placed 6th nationally at Big Hack 2025 and participated in Smart India Hackathon 2025."
             }
           }
         ]
@@ -216,8 +307,31 @@
   }
   </script>
 </head>
+
 <body>
   <div id="root"></div>
+  <noscript>
+    <main style="max-width:760px;margin:2rem auto;padding:1rem;font-family:sans-serif;line-height:1.6;">
+      <h1>Muhammad Ammar — AI/ML Engineer</h1>
+      <p>Final-year B.E. AI &amp; ML Engineering student at Acharya Institute of Technology, Bengaluru. Specializing in NLP, LLMs, Agentic AI, and full-stack engineering. Seeking AI/ML, GenAI, and NLP internships for 2026.</p>
+      <h2>Selected Builds (11)</h2>
+      <ol>
+        <li><a href="https://ukasha-constructions.vercel.app">Ukasha Constructions</a> — Live freelance client website.</li>
+        <li><a href="https://github.com/BEAST-AMMAR/meduverse">MeduVerse</a> — Healthcare GenAI platform (6th Place, Big Hack 2025 National).</li>
+        <li><a href="https://github.com/BEAST-AMMAR/Deviation-QMS-IQ">DeviationIQ</a> — FDA 21 CFR Part 11 LangGraph deviation intake module.</li>
+        <li><a href="https://github.com/BEAST-AMMAR/vidhichakshu">VidhiChakshu 3.0</a> — Indian legal &amp; heritage document AI (<a href="https://dharma-lens.vercel.app">live demo</a>).</li>
+        <li><a href="https://github.com/BEAST-AMMAR/Fake-news-detection-Engine">Fake News Detection Engine</a> — Tribrid Intelligence v2.1 (95.40% accuracy, 0.9896 ROC-AUC).</li>
+        <li><a href="https://github.com/BEAST-AMMAR/MY-LLM-council">Crux (LLM Council)</a> — Evidence-grounded contract second-opinion engine.</li>
+        <li><a href="https://github.com/BEAST-AMMAR/HYBRID-NIDS-v1.0">Hybrid NIDS v1.0</a> — Autoencoder + Isolation Forest + SHAP XAI + RAG.</li>
+        <li><a href="https://github.com/BEAST-AMMAR/MyQuantumm_space">ZapZip</a> — Quantum dynamics complexity validation instrument.</li>
+        <li><a href="https://github.com/BEAST-AMMAR/LaundryMann">Nexus Laundry AI</a> — Autonomous industrial garment sorting &amp; CV workcell.</li>
+        <li><a href="https://github.com/BEAST-AMMAR/FridgeASSIST">FridgeASSIST 2.0</a> — Edge vision smart refrigerator AI (ESP32-CAM).</li>
+        <li><a href="https://github.com/BEAST-AMMAR/Microplastic-detection-using-AIML-Mini-Project-">Microplastic Detection</a> — YOLOv8 + MobileNetV2 + XGBoost ensemble.</li>
+      </ol>
+      <p>Contact: <a href="mailto:muhammad2711.ammar@gmail.com">muhammad2711.ammar@gmail.com</a> | <a href="https://github.com/BEAST-AMMAR">GitHub</a> | <a href="https://www.linkedin.com/in/ammar271103">LinkedIn</a></p>
+    </main>
+  </noscript>
   <script type="module" src="/src/main.jsx"></script>
 </body>
+
 </html>

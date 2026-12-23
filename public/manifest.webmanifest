@@ -1,0 +1,16 @@
+{
+  "name": "Muhammad Ammar — AI/ML Engineer Portfolio",
+  "short_name": "Ammar Portfolio",
+  "description": "Portfolio of Muhammad Ammar — 11 shipped AI and web systems across GenAI, Agentic AI, Legal Tech, Pharma QMS, Cybersecurity, Robotics, Edge CV, and Quantum ML.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F4F0E5",
+  "theme_color": "#F4F0E5",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
