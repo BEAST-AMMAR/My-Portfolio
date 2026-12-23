@@ -43,28 +43,30 @@
 
 ---
 
-## 🛠️ The 9 Shipped AI Systems
+## 🛠️ The 11 Shipped AI & Web Systems
 
-A showcase of 9 end-to-end applications spanning 9 distinct technical domains:
+Synced directly with live repositories on [github.com/BEAST-AMMAR](https://github.com/BEAST-AMMAR):
 
-| # | System | Domain / Award | Key Tech Stack | Repository |
+| # | System | Domain / Highlight | Key Tech Stack | Link |
 | :-: | :--- | :--- | :--- | :-: |
-| **01** | **[MEDUVERSE](https://github.com/BEAST-AMMAR/Meduverse)** | 🏅 **6th Place — Big Hack 2025 (National)**<br>Clinical GenAI RAG Platform | LangChain, FAISS, FastAPI, React, LLM Fine-Tuning | [Repo ↗](https://github.com/BEAST-AMMAR/Meduverse) |
-| **02** | **[HYBRID NIDS](https://github.com/BEAST-AMMAR/hybrid-nids)** | Cybersecurity Deep Learning<br>Live Traffic Packet Analyzer | Autoencoder, Isolation Forest, Scapy, RAG, Docker | [Repo ↗](https://github.com/BEAST-AMMAR/hybrid-nids) |
-| **03** | **[LAUNDRYMANN](https://github.com/BEAST-AMMAR/LaundryMann)** | Smart IoT Multi-Model Computer Vision | YOLOv8, PyTorch CNN, Tesseract OCR, Streamlit | [Repo ↗](https://github.com/BEAST-AMMAR/LaundryMann) |
-| **04** | **FRIDGEASSIST** | Edge Vision & Food Spoilage Prevention | PyTorch 2.9M CNN, OpenCV, Raspberry Pi, Docker | [Repo ↗](https://github.com/BEAST-AMMAR) |
-| **05** | **AUTOMATED RESUME SCREENER** | NLP & Talent Intelligence | spaCy, Cosine Sim, FastAPI, React, Scikit-learn | [Repo ↗](https://github.com/BEAST-AMMAR) |
-| **06** | **VOICE ACCESSIBILITY ASSISTANT** | Edge Offline Speech Recognition | Vosk ASR, Python, pyttsx3, SoundDevice | [Repo ↗](https://github.com/BEAST-AMMAR) |
-| **07** | **QUANTUM HAMILTONIAN SIMULATOR** | Quantum Computing Research | Qiskit, Trotterization, NumPy, Matplotlib | [Repo ↗](https://github.com/BEAST-AMMAR) |
-| **08** | **IOT SENSOR ANOMALY DETECTION** | Time-Series Machine Learning | LSTM Autoencoder, PyTorch, Streaming API | [Repo ↗](https://github.com/BEAST-AMMAR) |
-| **09** | **FREELANCE FULL-STACK PLATFORM** | High-Conversion Cloud Web App | React, Supabase PostgreSQL, Tailwind, Vercel | [Repo ↗](https://github.com/BEAST-AMMAR) |
+| **01** | **[UKASHA CONSTRUCTIONS](https://ukasha-constructions.vercel.app)** | 🤝 Client Work — Live<br>Freelance Full-Stack Web | Client Work, Full-Stack, Vercel, Responsive UI | [Live Site ↗](https://ukasha-constructions.vercel.app) |
+| **02** | **[MEDUVERSE](https://github.com/BEAST-AMMAR/meduverse)** | 🏅 **6th Place — Big Hack 2025 (National)**<br>Healthcare GenAI Platform | FastAPI, LLMRouter, React, Framer Motion, Firebase, Docker | [Repo ↗](https://github.com/BEAST-AMMAR/meduverse) |
+| **03** | **[DEVIATION IQ](https://github.com/BEAST-AMMAR/Deviation-QMS-IQ)** | Pharma Compliance · Agentic AI<br>FDA 21 CFR Part 11 · 43+ tests | LangGraph, FastAPI, React 19, Redux Toolkit, ICH Q9 | [Repo ↗](https://github.com/BEAST-AMMAR/Deviation-QMS-IQ) |
+| **04** | **[VIDHICHAKSHU 3.0](https://github.com/BEAST-AMMAR/vidhichakshu)** | Legal & Heritage Document AI<br>[Live: dharma-lens.vercel.app](https://dharma-lens.vercel.app) | TypeScript, React, FastAPI, Node.js, Tailwind, Docker | [Repo ↗](https://github.com/BEAST-AMMAR/vidhichakshu) |
+| **05** | **[FAKE NEWS ENGINE](https://github.com/BEAST-AMMAR/Fake-news-detection-Engine)** | Tribrid Intelligence v2.1<br>95.40% Acc · 0.9896 ROC-AUC | Python, FastAPI, Scikit-learn, Probabilistic NLP, Docker | [Repo ↗](https://github.com/BEAST-AMMAR/Fake-news-detection-Engine) |
+| **06** | **[CRUX (LLM COUNCIL)](https://github.com/BEAST-AMMAR/MY-LLM-council)** | Decision AI · Contract Audit<br>0.00% hallucinated citations | Python, Multi-Agent, Consensus AI, Quote Gates, VOI | [Repo ↗](https://github.com/BEAST-AMMAR/MY-LLM-council) |
+| **07** | **[HYBRID NIDS v1.0](https://github.com/BEAST-AMMAR/HYBRID-NIDS-v1.0)** | Cybersecurity · Explainable AI<br>22,544-packet KDDTest+ | TensorFlow 2.16, Isolation Forest, SHAP XAI, RAG, FastAPI, React 19 | [Repo ↗](https://github.com/BEAST-AMMAR/HYBRID-NIDS-v1.0) |
+| **08** | **[ZAPZIP](https://github.com/BEAST-AMMAR/MyQuantumm_space)** | Quantum ML Research Instrument<br>Tier A Evidence · 100% tests | Python, Quantum ML, LZ76, Spectral Audit | [Repo ↗](https://github.com/BEAST-AMMAR/MyQuantumm_space) |
+| **09** | **[NEXUS LAUNDRY AI](https://github.com/BEAST-AMMAR/LaundryMann)** | LaundryMann 2.0 · Robotics CV<br>30/30 tests · 100% guardrails | YOLOv8, OpenCV, ROS Action, 6-DOF, FastAPI, Streamlit | [Repo ↗](https://github.com/BEAST-AMMAR/LaundryMann) |
+| **10** | **[FRIDGEASSIST 2.0](https://github.com/BEAST-AMMAR/FridgeASSIST)** | Edge Vision · Smart Home IoT<br>56/56 tests · ESP32-CAM | PyTorch 2.1, OpenCV 5.0, ESP32-CAM, FastAPI | [Repo ↗](https://github.com/BEAST-AMMAR/FridgeASSIST) |
+| **11** | **[MICROPLASTIC DETECTION](https://github.com/BEAST-AMMAR/Microplastic-detection-using-AIML-Mini-Project-)** | Environmental AI · Ensemble CV<br>15+ REST API endpoints | YOLOv8, MobileNetV2, XGBoost, CLAHE, ThingSpeak, Docker | [Repo ↗](https://github.com/BEAST-AMMAR/Microplastic-detection-using-AIML-Mini-Project-) |
 
 ---
 
 ## 🧠 SEO, AEO & GEO Optimization
 
 This project is built from the ground up for modern discoverability:
-- **SEO (Search Engine Optimization)**: Open Graph social cards (`/og-image.svg`), Twitter card metadata, semantic HTML5 structure, and clean crawl directives (`robots.txt`, `sitemap.xml`).
+- **SEO (Search Engine Optimization)**: Open Graph social cards (`/og-image.png`), Twitter card metadata, semantic HTML5 structure, and clean crawl directives (`robots.txt`, `sitemap.xml`).
 - **AEO (Answer Engine Optimization)**: Schema.org structured data including `Person`, `EducationalOrganization`, `ItemList` (projects), and `FAQPage` so search engines can directly answer queries about Ammar's background and projects.
 - **GEO (Generative Engine Optimization)**: Ships with a standardized [`/llms.txt`](public/llms.txt) knowledge base, enabling LLMs (Perplexity, ChatGPT Search, Claude, Gemini) to extract, attribute, and cite project details accurately.
 
@@ -76,7 +78,7 @@ This project is built from the ground up for modern discoverability:
 ammar-portfolio/
 ├── public/
 │   ├── favicon.svg          # Custom SVG Brand Favicon
-│   ├── og-image.svg         # 1200x630 Open Graph Social Preview
+│   ├── og-image.png         # 1200x630 Open Graph Social Preview (rasterized from og-image.svg)
 │   ├── robots.txt           # Crawler configuration & Sitemap reference
 │   ├── sitemap.xml          # XML sitemap for search engines
 │   └── llms.txt             # GEO standard knowledge file for AI bots

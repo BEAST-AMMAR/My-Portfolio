@@ -31,8 +31,9 @@ export default function SectionHead({ eyebrow, title, wm }) {
               whileInView={{ y: 0 }}
               viewport={{ once: true, margin: '-80px' }}
               transition={{ duration: .8, delay: i * .09, ease: EASE }}
-              dangerouslySetInnerHTML={{ __html: line }}
-            />
+            >
+              {line}
+            </motion.span>
           </span>
         ))}
       </h2>

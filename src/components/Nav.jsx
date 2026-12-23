@@ -21,6 +21,7 @@ export default function Nav({ ready }) {
       });
       setActive(cur);
     };
+    onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
@@ -50,17 +51,28 @@ export default function Nav({ ready }) {
 
         {/* Desktop Links */}
         <ul className="nav__links">
-          {LINKS.map((l) => (
-            <li key={l.href}>
-              <a
-                href={l.href}
-                data-cursor="GO"
-                className={active === l.href.replace('#', '') ? 'is-active' : ''}
-              >
-                {l.label}
-              </a>
-            </li>
-          ))}
+          {LINKS.map((l) => {
+            const isActive = active === l.href.replace('#', '');
+            return (
+              <li key={l.href}>
+                <a
+                  href={l.href}
+                  data-cursor="GO"
+                  className={isActive ? 'is-active' : ''}
+                >
+                  {isActive && (
+                    <motion.span
+                      className="nav__pill-bg"
+                      layoutId="nav-active-pill"
+                      transition={{ type: 'spring', stiffness: 360, damping: 30 }}
+                      aria-hidden="true"
+                    />
+                  )}
+                  <span className="nav__link-txt">{l.label}</span>
+                </a>
+              </li>
+            );
+          })}
         </ul>
 
         {/* Desktop Availability Pill */}

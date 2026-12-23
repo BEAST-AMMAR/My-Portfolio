@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
 import SectionHead from './SectionHead.jsx';
 import Magnetic from './Magnetic.jsx';
@@ -22,6 +22,27 @@ const up = (delay = 0) => ({
 
 export default function Contact() {
   const [status, setStatus] = useState('idle');
+  const [copied, setCopied] = useState(false);
+  const resetTimerRef = useRef(null);
+  const copyTimerRef = useRef(null);
+
+  useEffect(() => {
+    return () => {
+      if (resetTimerRef.current) clearTimeout(resetTimerRef.current);
+      if (copyTimerRef.current) clearTimeout(copyTimerRef.current);
+    };
+  }, []);
+
+  const copyEmail = async () => {
+    try {
+      await navigator.clipboard.writeText(PROFILE.email);
+      setCopied(true);
+      if (copyTimerRef.current) clearTimeout(copyTimerRef.current);
+      copyTimerRef.current = setTimeout(() => setCopied(false), 2200);
+    } catch {
+      setCopied(false);
+    }
+  };
 
   const send = async (e) => {
     e.preventDefault();
@@ -36,13 +57,14 @@ export default function Contact() {
       if (res.ok) { setStatus('sent'); form.reset(); }
       else setStatus('error');
     } catch { setStatus('error'); }
-    setTimeout(() => setStatus('idle'), 4000);
+    if (resetTimerRef.current) clearTimeout(resetTimerRef.current);
+    resetTimerRef.current = setTimeout(() => setStatus('idle'), 4000);
   };
 
   return (
     <section className="contact dotgrid" id="contact">
       <div className="wrap">
-        <SectionHead eyebrow="Contact" wm="HELLO" title={['LET’S', '<span class="hollow">BUILD</span>', '<span class="fill-lime">TOGETHER</span>']} />
+        <SectionHead eyebrow="Contact" wm="HELLO" title={['LET’S', <span className="hollow">BUILD</span>, <span className="fill-lime">TOGETHER</span>]} />
         <div className="contact__grid">
           <div>
             <motion.p className="contact__sub" {...up(0.15)}>
@@ -50,8 +72,25 @@ export default function Contact() {
               Building something intelligent? I want to hear about it.
             </motion.p>
             <motion.div className="clinks" {...up(0.25)}>
-              {LINKS.map((l) => (
-                <motion.a key={l.label} className="clink" href={l.href} target="_blank" rel="noreferrer" whileHover={{ x: 6 }} data-cursor={l.cursor}>
+              <div className="clink-row">
+                <motion.a className="clink clink--grow" href={LINKS[0].href} target="_blank" rel="noreferrer" whileHover={{ x: 6 }} whileTap={{ scale: 0.985 }} data-cursor={LINKS[0].cursor}>
+                  <span className="clink__ico">{LINKS[0].ico}</span>
+                  <span>{LINKS[0].label}</span>
+                  <span className="clink__arr">↗</span>
+                </motion.a>
+                <motion.button
+                  type="button"
+                  className={`clink__copy ${copied ? 'is-copied' : ''}`}
+                  onClick={copyEmail}
+                  whileTap={{ scale: 0.92 }}
+                  aria-label="Copy email address"
+                  data-cursor={copied ? 'DONE' : 'COPY'}
+                >
+                  {copied ? 'Copied ✓' : 'Copy'}
+                </motion.button>
+              </div>
+              {LINKS.slice(1).map((l) => (
+                <motion.a key={l.label} className="clink" href={l.href} target="_blank" rel="noreferrer" whileHover={{ x: 6 }} whileTap={{ scale: 0.985 }} data-cursor={l.cursor}>
                   <span className="clink__ico">{l.ico}</span>
                   <span>{l.label}</span>
                   <span className="clink__arr">↗</span>

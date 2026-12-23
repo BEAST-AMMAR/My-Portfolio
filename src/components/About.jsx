@@ -43,7 +43,7 @@ export default function About() {
         <SectionHead
           eyebrow="About Me"
           wm="AIML"
-          title={['WHO <span class="hollow">I AM</span>', '<span class="fill-lime">NOW</span>']}
+          title={[<>WHO <span className="hollow">I AM</span></>, <span className="fill-lime">NOW</span>]}
         />
 
         <div className="about__grid">

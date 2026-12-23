@@ -1,10 +1,11 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
 
 const EASE = [0.76, 0, 0.24, 1];
 
 export default function Preloader({ onDone }) {
   const [count, setCount] = useState(0);
+  const doneTimerRef = useRef(null);
 
   useEffect(() => {
     let v = 0;
@@ -13,11 +14,14 @@ export default function Preloader({ onDone }) {
       if (v >= 100) {
         v = 100;
         clearInterval(iv);
-        setTimeout(onDone, 450);
+        doneTimerRef.current = setTimeout(onDone, 450);
       }
       setCount(v);
     }, 55);
-    return () => clearInterval(iv);
+    return () => {
+      clearInterval(iv);
+      if (doneTimerRef.current) clearTimeout(doneTimerRef.current);
+    };
   }, [onDone]);
 
   return (
@@ -62,7 +66,7 @@ export default function Preloader({ onDone }) {
         transition={{ duration: 0.4 }}
       >
         <div className="preloader__count">{count}%</div>
-        <div className="preloader__hint">Compiling intelligence…<br />Nine systems · zero excuses</div>
+        <div className="preloader__hint">Compiling intelligence…<br />11 systems · zero excuses</div>
       </motion.div>
 
       <motion.div

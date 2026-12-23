@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { AnimatePresence, motion, useScroll, useTransform } from 'framer-motion';
-import ThreeHero from './ThreeHero.jsx';
+import HeroShowcase from './HeroShowcase.jsx';
 import Magnetic from './Magnetic.jsx';
 import { PROFILE } from '../data.js';
 
@@ -82,8 +82,8 @@ export default function Hero({ ready }) {
 
           <motion.p className="hero__sub" style={{ y: ySub }} {...f(0.85)}>
             <strong>{PROFILE.role} — {PROFILE.tagline}.</strong> I don't collect tutorials,
-            I ship systems. Nine domains, nine repos, zero excuses — currently seeking
-            AI/ML · GenAI · NLP internships for 2026.
+            I ship systems. 11 live &amp; open-source builds across GenAI, Agentic AI,
+            Legal Tech, Pharma QMS, Cybersecurity, Robotics, Edge CV, and Quantum ML.
           </motion.p>
 
           <motion.div className="hero__ctas" {...f(1.0)}>
@@ -97,19 +97,9 @@ export default function Hero({ ready }) {
           </motion.div>
         </motion.div>
 
-        <motion.div
-          className="hero__right"
-          initial={{ opacity: 0, scale: 0.85 }}
-          animate={ready ? { opacity: 1, scale: 1 } : {}}
-          transition={{ duration: 1.1, delay: 0.55, ease: EASE }}
-          data-cursor="AIML"
-        >
-          <div className="hero__field" aria-hidden="true" />
-          <motion.span className="sticker sticker--1" animate={{ rotate: [6, -4, 6] }} transition={{ duration: 5, repeat: Infinity, ease: 'easeInOut' }}>9 DOMAINS</motion.span>
-          <motion.span className="sticker sticker--2" animate={{ rotate: [-5, 5, -5] }} transition={{ duration: 6, repeat: Infinity, ease: 'easeInOut' }}>9 END-TO-END SYSTEMS</motion.span>
-          <motion.span className="sticker sticker--3" animate={{ y: [0, -8, 0] }} transition={{ duration: 4, repeat: Infinity, ease: 'easeInOut' }}>SHIP &gt; TUTORIALS</motion.span>
-          <ThreeHero progress={scrollYProgress} />
-        </motion.div>
+        <div className="hero__right">
+          <HeroShowcase ready={ready} />
+        </div>
       </div>
 
       <motion.div className="hero__scroll" style={{ y: yScrollCue, opacity }}>

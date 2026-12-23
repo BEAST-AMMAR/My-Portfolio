@@ -18,7 +18,7 @@ export default function Skills() {
     <section className="skills dotgrid" id="skills">
       <div className="wrap skills__layout">
         <div className="skills__sticky">
-          <SectionHead eyebrow="Skills" wm="STACK" title={['THE', '<span class="fill-lime">TOOLKIT</span>']} />
+          <SectionHead eyebrow="Skills" wm="STACK" title={['THE', <span className="fill-lime">TOOLKIT</span>]} />
           <motion.p
             className="skills__desc"
             initial={{ opacity: 0, y: 24 }}
@@ -26,8 +26,8 @@ export default function Skills() {
             viewport={{ once: true }}
             transition={{ duration: .7, delay: .25, ease: EASE }}
           >
-            Forged across 9 shipped repos — research-grade AI, production full-stack,
-            and the glue (Docker, MLOps) that holds it together.
+            Forged across 11 shipped builds — agentic AI, regulated enterprise systems,
+            full-stack engineering, robotics, and quantum validation harnesses.
           </motion.p>
         </div>
 

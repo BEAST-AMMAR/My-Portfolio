@@ -3,6 +3,7 @@ import { motion, useMotionValue, useSpring } from 'framer-motion';
 
 export default function Cursor() {
   const [hovered, setHovered] = useState(false);
+  const [pressed, setPressed] = useState(false);
   const [label, setLabel] = useState('');
   const x = useMotionValue(-100);
   const y = useMotionValue(-100);
@@ -12,22 +13,36 @@ export default function Cursor() {
   useEffect(() => {
     const move = (e) => { x.set(e.clientX); y.set(e.clientY); };
     const over = (e) => {
-      const t = e.target.closest('a, button, [data-hover]');
+      const t = e.target instanceof Element ? e.target.closest('a, button, [data-hover]') : null;
       setHovered(!!t);
       setLabel(t?.getAttribute?.('data-cursor') || '');
     };
-    window.addEventListener('mousemove', move);
-    window.addEventListener('mouseover', over);
-    return () => { window.removeEventListener('mousemove', move); window.removeEventListener('mouseover', over); };
+    const down = () => setPressed(true);
+    const up = () => setPressed(false);
+    window.addEventListener('mousemove', move, { passive: true });
+    window.addEventListener('mouseover', over, { passive: true });
+    window.addEventListener('mousedown', down, { passive: true });
+    window.addEventListener('mouseup', up, { passive: true });
+    return () => {
+      window.removeEventListener('mousemove', move);
+      window.removeEventListener('mouseover', over);
+      window.removeEventListener('mousedown', down);
+      window.removeEventListener('mouseup', up);
+    };
   }, [x, y]);
 
   return (
     <>
-      <motion.div className="cursor-dot" style={{ x, y, translateX: '-50%', translateY: '-50%' }} />
+      <motion.div
+        className="cursor-dot"
+        style={{ x, y, translateX: '-50%', translateY: '-50%' }}
+        animate={{ scale: pressed ? 0.6 : 1 }}
+        transition={{ type: 'spring', stiffness: 450, damping: 24 }}
+      />
       <motion.div
         className="cursor-ring"
         style={{ x: rx, y: ry, translateX: '-50%', translateY: '-50%' }}
-        animate={{ scale: hovered ? 1.9 : 1 }}
+        animate={{ scale: pressed ? 0.78 : hovered ? 1.9 : 1 }}
         transition={{ type: 'spring', stiffness: 300, damping: 20 }}
       />
       <motion.div

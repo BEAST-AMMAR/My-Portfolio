@@ -20,7 +20,8 @@ export default function Marquee({ items, flat }) {
     const f = factor.get();
     const dir = f < -0.05 ? -1 : 1;              // scroll up → reverse
     const speed = 55 + Math.min(Math.abs(f) * 45, 240);
-    const half = trackRef.current ? trackRef.current.scrollWidth / 2 : 1;
+    const half = trackRef.current ? trackRef.current.scrollWidth / 2 : 0;
+    if (!half) return;
     x.set(wrap(-half, 0, x.get() + dir * -speed * (delta / 1000)));
   });
 
